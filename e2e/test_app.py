@@ -2,11 +2,11 @@
 from playwright.sync_api import Page, expect
 
 
-# Test that the main heading is visible
+# Test that the welcome heading is visible
 def test_heading(page: Page):
 
-    # Open the website in the browser
+    # Open the planner in the browser
     page.goto("http://localhost:5173/")
 
-    # Check that the main heading appears on the page
-    expect(page.get_by_role("heading", name="Busy Mommie Planner")).to_be_visible()
+    # Check that the welcome heading appears
+    expect(page.get_by_role("heading", name="Welcome to Your Family Planner")).to_be_visible()
