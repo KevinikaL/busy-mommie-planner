@@ -10,3 +10,12 @@ def test_heading(page: Page):
 
     # Check that the welcome heading appears
     expect(page.get_by_role("heading", name="Welcome to Your Family Planner")).to_be_visible()
+
+
+
+def test_add_button(page):
+    # Open the webpage
+    page.goto("http://localhost:5173/")
+
+    # Check that the Add button is visible
+    expect(page.get_by_role("button", name="Add")).to_be_visible()
