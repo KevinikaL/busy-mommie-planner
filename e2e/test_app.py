@@ -17,5 +17,8 @@ def test_add_button(page):
     # Open the webpage
     page.goto("http://localhost:5173/")
 
-    # Check that the Add button is visible
-    expect(page.get_by_role("button", name="Add")).to_be_visible()
+   # Click the Open Planner button to enter the planner
+    page.get_by_role("button", name="Open Planner").click()
+
+    # Check that the Add Task button is visible
+    expect(page.get_by_role("button", name="Add Task")).to_be_visible()
